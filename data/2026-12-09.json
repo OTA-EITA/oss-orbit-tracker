@@ -1,14 +1,14 @@
 {
-  "collected_at": "2026-12-02 20:19:32",
+  "collected_at": "2026-12-09 09:55:26",
   "trending": [
     {
       "name": "codecrafters-io/build-your-own-x",
       "description": "Master programming by recreating your favorite technologies from scratch.",
-      "stars": 567033,
-      "forks": 52965,
+      "stars": 568229,
+      "forks": 53077,
       "language": "Markdown",
       "url": "https://github.com/codecrafters-io/build-your-own-x",
-      "updated_at": "2026-12-02T20:11:12Z",
+      "updated_at": "2026-12-09T09:54:10Z",
       "created_at": "2018-05-09T12:03:18Z",
       "topics": [
         "awesome-list",
@@ -18,16 +18,16 @@
         "tutorial-exercises",
         "tutorials"
       ],
-      "open_issues": 653
+      "open_issues": 657
     },
     {
       "name": "sindresorhus/awesome",
       "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
-      "stars": 546507,
-      "forks": 38807,
+      "stars": 549813,
+      "forks": 38966,
       "language": "Unknown",
       "url": "https://github.com/sindresorhus/awesome",
-      "updated_at": "2026-12-02T20:14:39Z",
+      "updated_at": "2026-12-09T09:54:55Z",
       "created_at": "2014-07-11T13:42:37Z",
       "topics": [
         "awesome",
@@ -41,11 +41,11 @@
     {
       "name": "public-apis/public-apis",
       "description": "A collective list of free APIs",
-      "stars": 502636,
-      "forks": 56708,
+      "stars": 503853,
+      "forks": 57050,
       "language": "Python",
       "url": "https://github.com/public-apis/public-apis",
-      "updated_at": "2026-12-02T20:12:10Z",
+      "updated_at": "2026-12-09T09:54:18Z",
       "created_at": "2016-03-20T23:49:42Z",
       "topics": [
         "api",
@@ -62,16 +62,16 @@
         "resources",
         "software"
       ],
-      "open_issues": 3145
+      "open_issues": 3393
     },
     {
       "name": "morluto/rea",
-      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "stars": 487184,
-      "forks": 117933,
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 494156,
+      "forks": 119052,
       "language": "TypeScript",
       "url": "https://github.com/morluto/rea",
-      "updated_at": "2026-12-02T20:18:48Z",
+      "updated_at": "2026-12-09T09:54:31Z",
       "created_at": "2026-04-14T00:51:32Z",
       "topics": [
         "agent-skills",
@@ -95,16 +95,16 @@
         "touhou",
         "typescript"
       ],
-      "open_issues": 1173
+      "open_issues": 1298
     },
     {
       "name": "freeCodeCamp/freeCodeCamp",
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "stars": 459870,
-      "forks": 47357,
+      "stars": 460104,
+      "forks": 47398,
       "language": "TypeScript",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "updated_at": "2026-12-02T19:51:08Z",
+      "updated_at": "2026-12-09T09:35:12Z",
       "created_at": "2014-12-24T17:49:19Z",
       "topics": [
         "careers",
@@ -123,16 +123,16 @@
         "react",
         "teachers"
       ],
-      "open_issues": 147
+      "open_issues": 136
     },
     {
       "name": "EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
-      "stars": 403065,
-      "forks": 67365,
+      "stars": 403527,
+      "forks": 67469,
       "language": "Python",
       "url": "https://github.com/EbookFoundation/free-programming-books",
-      "updated_at": "2026-12-02T19:39:23Z",
+      "updated_at": "2026-12-09T09:30:57Z",
       "created_at": "2013-10-11T06:50:37Z",
       "topics": [
         "books",
@@ -141,16 +141,16 @@
         "list",
         "resource"
       ],
-      "open_issues": 147
+      "open_issues": 146
     },
     {
       "name": "openclaw/openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "stars": 395578,
-      "forks": 83067,
+      "stars": 395901,
+      "forks": 83134,
       "language": "TypeScript",
       "url": "https://github.com/openclaw/openclaw",
-      "updated_at": "2026-12-02T19:49:09Z",
+      "updated_at": "2026-12-09T09:51:00Z",
       "created_at": "2025-11-24T10:16:47Z",
       "topics": [
         "ai",
@@ -161,16 +161,16 @@
         "own-your-data",
         "personal"
       ],
-      "open_issues": 9659
+      "open_issues": 10108
     },
     {
       "name": "donnemartin/system-design-primer",
       "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
-      "stars": 380101,
-      "forks": 59446,
+      "stars": 379826,
+      "forks": 59504,
       "language": "Python",
       "url": "https://github.com/donnemartin/system-design-primer",
-      "updated_at": "2026-12-02T20:18:21Z",
+      "updated_at": "2026-12-09T09:35:14Z",
       "created_at": "2017-02-26T16:15:28Z",
       "topics": [
         "design",
@@ -187,16 +187,16 @@
         "web-application",
         "webapp"
       ],
-      "open_issues": 650
+      "open_issues": 654
     },
     {
       "name": "nilbuild/developer-roadmap",
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-      "stars": 373219,
-      "forks": 45597,
+      "stars": 373594,
+      "forks": 45783,
       "language": "TypeScript",
       "url": "https://github.com/nilbuild/developer-roadmap",
-      "updated_at": "2026-12-02T19:52:10Z",
+      "updated_at": "2026-12-09T09:47:41Z",
       "created_at": "2017-03-15T13:45:52Z",
       "topics": [
         "angular-roadmap",
@@ -223,11 +223,11 @@
     {
       "name": "jwasham/coding-interview-university",
       "description": "A complete computer science study plan to become a software engineer.",
-      "stars": 365339,
-      "forks": 85305,
+      "stars": 365576,
+      "forks": 85369,
       "language": "Unknown",
       "url": "https://github.com/jwasham/coding-interview-university",
-      "updated_at": "2026-12-02T20:01:40Z",
+      "updated_at": "2026-12-09T09:27:31Z",
       "created_at": "2016-06-06T02:34:12Z",
       "topics": [
         "algorithm",
@@ -243,16 +243,16 @@
         "software-engineering",
         "study-plan"
       ],
-      "open_issues": 27
+      "open_issues": 29
     },
     {
       "name": "awesome-selfhosted/awesome-selfhosted",
       "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
-      "stars": 342596,
-      "forks": 16022,
+      "stars": 344549,
+      "forks": 16098,
       "language": "Unknown",
       "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "updated_at": "2026-12-02T20:17:20Z",
+      "updated_at": "2026-12-09T09:51:59Z",
       "created_at": "2015-06-01T02:33:17Z",
       "topics": [
         "awesome",
@@ -267,13 +267,25 @@
       "open_issues": 0
     },
     {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 343264,
+      "forks": 29136,
+      "language": "Shell",
+      "url": "https://github.com/mattpocock/skills",
+      "updated_at": "2026-12-09T09:55:15Z",
+      "created_at": "2026-02-03T11:15:53Z",
+      "topics": [],
+      "open_issues": 240
+    },
+    {
       "name": "vinta/awesome-python",
       "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-      "stars": 338600,
-      "forks": 29174,
+      "stars": 338957,
+      "forks": 29207,
       "language": "Python",
       "url": "https://github.com/vinta/awesome-python",
-      "updated_at": "2026-12-02T20:17:48Z",
+      "updated_at": "2026-12-09T09:51:05Z",
       "created_at": "2014-06-27T21:00:06Z",
       "topics": [
         "awesome",
@@ -286,25 +298,13 @@
       "open_issues": 22
     },
     {
-      "name": "mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 337817,
-      "forks": 28477,
-      "language": "Shell",
-      "url": "https://github.com/mattpocock/skills",
-      "updated_at": "2026-12-02T20:18:10Z",
-      "created_at": "2026-02-03T11:15:53Z",
-      "topics": [],
-      "open_issues": 259
-    },
-    {
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
-      "stars": 331319,
-      "forks": 29650,
+      "stars": 335207,
+      "forks": 29930,
       "language": "Shell",
       "url": "https://github.com/obra/superpowers",
-      "updated_at": "2026-12-02T20:16:11Z",
+      "updated_at": "2026-12-09T09:53:54Z",
       "created_at": "2025-10-09T19:45:18Z",
       "topics": [
         "ai",
@@ -316,16 +316,16 @@
         "subagent-driven-development",
         "superpowers"
       ],
-      "open_issues": 383
+      "open_issues": 380
     },
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 315210,
-      "forks": 46206,
+      "stars": 319817,
+      "forks": 46841,
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC",
-      "updated_at": "2026-12-02T20:18:39Z",
+      "updated_at": "2026-12-09T09:53:27Z",
       "created_at": "2026-01-18T00:51:51Z",
       "topics": [
         "ai-agents",
@@ -337,16 +337,33 @@
         "mcp",
         "productivity"
       ],
-      "open_issues": 263
+      "open_issues": 300
+    },
+    {
+      "name": "deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "stars": 292568,
+      "forks": 36757,
+      "language": "TypeScript",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "updated_at": "2026-12-09T09:39:17Z",
+      "created_at": "2026-08-13T11:56:32Z",
+      "topics": [
+        "ai-agents",
+        "cordis",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "open_issues": 0
     },
     {
       "name": "practical-tutorials/project-based-learning",
       "description": "Curated list of project-based tutorials",
-      "stars": 290885,
-      "forks": 36888,
+      "stars": 291251,
+      "forks": 36926,
       "language": "Python",
       "url": "https://github.com/practical-tutorials/project-based-learning",
-      "updated_at": "2026-12-02T20:11:52Z",
+      "updated_at": "2026-12-09T09:12:15Z",
       "created_at": "2017-04-12T05:07:46Z",
       "topics": [
         "beginner-project",
@@ -358,45 +375,28 @@
         "tutorial",
         "webdevelopment"
       ],
-      "open_issues": 213
-    },
-    {
-      "name": "deepseek-ai/deepseek-harness",
-      "description": "DeepSeek Harness: Everything is a Plugin.",
-      "stars": 290133,
-      "forks": 36352,
-      "language": "TypeScript",
-      "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "updated_at": "2026-12-02T20:10:53Z",
-      "created_at": "2026-08-13T11:56:32Z",
-      "topics": [
-        "ai-agents",
-        "cordis",
-        "dsh",
-        "dsh-plugin"
-      ],
-      "open_issues": 0
+      "open_issues": 217
     },
     {
       "name": "996icu/996.ICU",
       "description": "Repo for counting stars and contributing. Press F to pay respect to glorious developers.",
-      "stars": 277251,
-      "forks": 20600,
+      "stars": 277238,
+      "forks": 20586,
       "language": "Unknown",
       "url": "https://github.com/996icu/996.ICU",
-      "updated_at": "2026-12-02T16:03:32Z",
+      "updated_at": "2026-12-09T09:55:17Z",
       "created_at": "2019-03-26T07:31:14Z",
       "topics": [],
-      "open_issues": 16682
+      "open_issues": 16684
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 267770,
-      "forks": 60983,
+      "stars": 269494,
+      "forks": 61505,
       "language": "Python",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "updated_at": "2026-12-02T20:11:43Z",
+      "updated_at": "2026-12-09T09:53:57Z",
       "created_at": "2025-07-22T22:22:28Z",
       "topics": [
         "ai",
@@ -413,16 +413,16 @@
         "nous-research",
         "openai"
       ],
-      "open_issues": 54059
+      "open_issues": 54751
     },
     {
       "name": "trimstray/the-book-of-secret-knowledge",
       "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
-      "stars": 263109,
-      "forks": 15036,
+      "stars": 264698,
+      "forks": 15077,
       "language": "Unknown",
       "url": "https://github.com/trimstray/the-book-of-secret-knowledge",
-      "updated_at": "2026-12-02T20:14:31Z",
+      "updated_at": "2026-12-09T09:39:44Z",
       "created_at": "2018-06-23T10:43:14Z",
       "topics": [
         "awesome",
@@ -445,16 +445,16 @@
         "security-researchers",
         "sysops"
       ],
-      "open_issues": 190
+      "open_issues": 189
     },
     {
       "name": "torvalds/linux",
       "description": "Linux kernel source tree",
-      "stars": 257618,
-      "forks": 66929,
+      "stars": 257658,
+      "forks": 67211,
       "language": "C",
       "url": "https://github.com/torvalds/linux",
-      "updated_at": "2026-12-02T20:18:34Z",
+      "updated_at": "2026-12-09T09:50:15Z",
       "created_at": "2011-09-04T22:48:12Z",
       "topics": [],
       "open_issues": 3
@@ -462,11 +462,11 @@
     {
       "name": "react/react",
       "description": "The library for web and native user interfaces.",
-      "stars": 253051,
-      "forks": 51962,
+      "stars": 252546,
+      "forks": 52149,
       "language": "JavaScript",
       "url": "https://github.com/react/react",
-      "updated_at": "2026-12-02T20:12:24Z",
+      "updated_at": "2026-12-09T09:46:23Z",
       "created_at": "2013-05-24T16:15:54Z",
       "topics": [
         "declarative",
@@ -476,40 +476,40 @@
         "react",
         "ui"
       ],
-      "open_issues": 1686
+      "open_issues": 1749
     },
     {
       "name": "multica-ai/andrej-karpathy-skills",
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
-      "stars": 238047,
-      "forks": 23633,
+      "stars": 239574,
+      "forks": 23802,
       "language": "Unknown",
       "url": "https://github.com/multica-ai/andrej-karpathy-skills",
-      "updated_at": "2026-12-02T20:08:39Z",
+      "updated_at": "2026-12-09T09:53:29Z",
       "created_at": "2026-01-27T03:53:13Z",
       "topics": [],
-      "open_issues": 139
+      "open_issues": 140
     },
     {
       "name": "anomalyco/opencode",
       "description": "The open source coding agent.",
-      "stars": 230658,
-      "forks": 31501,
+      "stars": 231948,
+      "forks": 31753,
       "language": "TypeScript",
       "url": "https://github.com/anomalyco/opencode",
-      "updated_at": "2026-12-02T20:12:37Z",
+      "updated_at": "2026-12-09T09:46:30Z",
       "created_at": "2025-04-30T20:08:00Z",
       "topics": [],
-      "open_issues": 4207
+      "open_issues": 4286
     },
     {
       "name": "TheAlgorithms/Python",
       "description": "All Algorithms implemented in Python",
-      "stars": 226610,
-      "forks": 51373,
+      "stars": 226717,
+      "forks": 51377,
       "language": "Python",
       "url": "https://github.com/TheAlgorithms/Python",
-      "updated_at": "2026-12-02T20:08:10Z",
+      "updated_at": "2026-12-09T09:53:35Z",
       "created_at": "2016-07-16T09:44:01Z",
       "topics": [
         "algorithm",
@@ -527,16 +527,16 @@
         "sorting-algorithms",
         "sorts"
       ],
-      "open_issues": 173
+      "open_issues": 189
     },
     {
       "name": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "stars": 215248,
-      "forks": 11476,
+      "stars": 218514,
+      "forks": 11534,
       "language": "TypeScript",
       "url": "https://github.com/firecrawl/firecrawl",
-      "updated_at": "2026-12-02T20:15:49Z",
+      "updated_at": "2026-12-09T09:46:00Z",
       "created_at": "2024-04-15T21:02:29Z",
       "topics": [
         "ai",
@@ -559,16 +559,36 @@
         "web-search",
         "webscraping"
       ],
-      "open_issues": 867
+      "open_issues": 929
+    },
+    {
+      "name": "yt-dlp/yt-dlp",
+      "description": "A feature-rich command-line audio/video downloader",
+      "stars": 214116,
+      "forks": 19057,
+      "language": "Python",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "updated_at": "2026-12-09T09:52:06Z",
+      "created_at": "2020-10-26T04:22:55Z",
+      "topics": [
+        "cli",
+        "downloader",
+        "python",
+        "sponsorblock",
+        "youtube-dl",
+        "youtube-downloader",
+        "yt-dlp"
+      ],
+      "open_issues": 2741
     },
     {
       "name": "n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 212874,
-      "forks": 61735,
+      "stars": 213605,
+      "forks": 61790,
       "language": "TypeScript",
       "url": "https://github.com/n8n-io/n8n",
-      "updated_at": "2026-12-02T19:56:38Z",
+      "updated_at": "2026-12-09T09:52:09Z",
       "created_at": "2019-06-22T09:24:21Z",
       "topics": [
         "ai",
@@ -592,53 +612,16 @@
         "workflow",
         "workflow-automation"
       ],
-      "open_issues": 1322
-    },
-    {
-      "name": "vuejs/vue",
-      "description": "This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core",
-      "stars": 212565,
-      "forks": 33668,
-      "language": "TypeScript",
-      "url": "https://github.com/vuejs/vue",
-      "updated_at": "2026-12-02T20:12:13Z",
-      "created_at": "2013-07-29T03:24:51Z",
-      "topics": [
-        "framework",
-        "frontend",
-        "javascript",
-        "vue"
-      ],
-      "open_issues": 642
-    },
-    {
-      "name": "yt-dlp/yt-dlp",
-      "description": "A feature-rich command-line audio/video downloader",
-      "stars": 212411,
-      "forks": 18845,
-      "language": "Python",
-      "url": "https://github.com/yt-dlp/yt-dlp",
-      "updated_at": "2026-12-02T20:19:09Z",
-      "created_at": "2020-10-26T04:22:55Z",
-      "topics": [
-        "cli",
-        "downloader",
-        "python",
-        "sponsorblock",
-        "youtube-dl",
-        "youtube-downloader",
-        "yt-dlp"
-      ],
-      "open_issues": 2769
+      "open_issues": 1363
     },
     {
       "name": "ossu/computer-science",
       "description": "🎓 Path to a free self-taught education in Computer Science!",
-      "stars": 211841,
-      "forks": 26191,
+      "stars": 212419,
+      "forks": 26360,
       "language": "HTML",
       "url": "https://github.com/ossu/computer-science",
-      "updated_at": "2026-12-02T20:15:18Z",
+      "updated_at": "2026-12-09T09:31:11Z",
       "created_at": "2014-05-04T00:18:39Z",
       "topics": [
         "awesome-list",
@@ -646,16 +629,33 @@
         "courses",
         "curriculum"
       ],
-      "open_issues": 34
+      "open_issues": 35
+    },
+    {
+      "name": "vuejs/vue",
+      "description": "This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core",
+      "stars": 211926,
+      "forks": 33735,
+      "language": "TypeScript",
+      "url": "https://github.com/vuejs/vue",
+      "updated_at": "2026-12-09T09:27:16Z",
+      "created_at": "2013-07-29T03:24:51Z",
+      "topics": [
+        "framework",
+        "frontend",
+        "javascript",
+        "vue"
+      ],
+      "open_issues": 640
     },
     {
       "name": "DigitalPlatDev/FreeDomain",
       "description": "Free domain registration and practical DNS learning resources for everyone.",
-      "stars": 209898,
-      "forks": 4716,
+      "stars": 210575,
+      "forks": 4727,
       "language": "Markdown",
       "url": "https://github.com/DigitalPlatDev/FreeDomain",
-      "updated_at": "2026-12-02T19:33:38Z",
+      "updated_at": "2026-12-09T09:45:26Z",
       "created_at": "2024-05-30T13:23:00Z",
       "topics": [
         "digitalplat",
@@ -677,27 +677,13 @@
       "open_issues": 40
     },
     {
-      "name": "anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "stars": 203604,
-      "forks": 23836,
-      "language": "Python",
-      "url": "https://github.com/anthropics/skills",
-      "updated_at": "2026-12-02T20:13:28Z",
-      "created_at": "2025-09-22T15:53:31Z",
-      "topics": [
-        "agent-skills"
-      ],
-      "open_issues": 1592
-    },
-    {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 203586,
-      "forks": 11665,
+      "stars": 207532,
+      "forks": 12015,
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "updated_at": "2026-12-02T20:17:20Z",
+      "updated_at": "2026-12-09T09:54:22Z",
       "created_at": "2026-06-12T00:52:37Z",
       "topics": [
         "agent-skills",
@@ -711,37 +697,30 @@
         "prompt-engineering",
         "yagni"
       ],
-      "open_issues": 374
+      "open_issues": 391
     },
     {
-      "name": "tensorflow/tensorflow",
-      "description": "An Open Source Machine Learning Framework for Everyone",
-      "stars": 201981,
-      "forks": 77312,
-      "language": "C++",
-      "url": "https://github.com/tensorflow/tensorflow",
-      "updated_at": "2026-12-02T19:39:29Z",
-      "created_at": "2015-11-07T01:19:20Z",
+      "name": "anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "stars": 206128,
+      "forks": 24143,
+      "language": "Python",
+      "url": "https://github.com/anthropics/skills",
+      "updated_at": "2026-12-09T09:54:22Z",
+      "created_at": "2025-09-22T15:53:31Z",
       "topics": [
-        "deep-learning",
-        "deep-neural-networks",
-        "distributed",
-        "machine-learning",
-        "ml",
-        "neural-network",
-        "python",
-        "tensorflow"
+        "agent-skills"
       ],
-      "open_issues": 3456
+      "open_issues": 1623
     },
     {
       "name": "massgravel/Microsoft-Activation-Scripts",
       "description": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
-      "stars": 201831,
-      "forks": 19023,
+      "stars": 202599,
+      "forks": 19066,
       "language": "Batchfile",
       "url": "https://github.com/massgravel/Microsoft-Activation-Scripts",
-      "updated_at": "2026-12-02T20:08:45Z",
+      "updated_at": "2026-12-09T09:42:44Z",
       "created_at": "2020-01-12T23:03:34Z",
       "topics": [
         "activator",
@@ -761,16 +740,37 @@
         "windows-10",
         "windows-11"
       ],
-      "open_issues": 3
+      "open_issues": 6
+    },
+    {
+      "name": "tensorflow/tensorflow",
+      "description": "An Open Source Machine Learning Framework for Everyone",
+      "stars": 201465,
+      "forks": 77330,
+      "language": "C++",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "updated_at": "2026-12-09T08:09:26Z",
+      "created_at": "2015-11-07T01:19:20Z",
+      "topics": [
+        "deep-learning",
+        "deep-neural-networks",
+        "distributed",
+        "machine-learning",
+        "ml",
+        "neural-network",
+        "python",
+        "tensorflow"
+      ],
+      "open_issues": 3519
     },
     {
       "name": "microsoft/markitdown",
       "description": "Python tool for converting files and office documents to Markdown.",
-      "stars": 199488,
-      "forks": 15181,
+      "stars": 200527,
+      "forks": 15330,
       "language": "Python",
       "url": "https://github.com/microsoft/markitdown",
-      "updated_at": "2026-12-02T20:12:11Z",
+      "updated_at": "2026-12-09T09:52:32Z",
       "created_at": "2024-11-13T19:56:40Z",
       "topics": [
         "autogen",
@@ -781,16 +781,16 @@
         "openai",
         "pdf"
       ],
-      "open_issues": 860
+      "open_issues": 908
     },
     {
       "name": "avelino/awesome-go",
       "description": "A curated list of awesome Go frameworks, libraries and software",
-      "stars": 197234,
-      "forks": 13797,
+      "stars": 198571,
+      "forks": 13920,
       "language": "Go",
       "url": "https://github.com/avelino/awesome-go",
-      "updated_at": "2026-12-02T20:14:30Z",
+      "updated_at": "2026-12-09T09:51:25Z",
       "created_at": "2014-07-06T13:42:15Z",
       "topics": [
         "awesome",
@@ -800,16 +800,16 @@
         "golang-library",
         "hacktoberfest"
       ],
-      "open_issues": 98
+      "open_issues": 100
     },
     {
       "name": "trekhleb/javascript-algorithms",
       "description": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "stars": 196771,
-      "forks": 30953,
+      "stars": 196774,
+      "forks": 30951,
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms",
-      "updated_at": "2026-12-02T19:48:48Z",
+      "updated_at": "2026-12-09T09:27:21Z",
       "created_at": "2018-03-24T07:47:04Z",
       "topics": [
         "algorithm",
@@ -826,11 +826,11 @@
     {
       "name": "microsoft/vscode",
       "description": "Visual Studio Code",
-      "stars": 196046,
-      "forks": 43889,
+      "stars": 195638,
+      "forks": 44114,
       "language": "TypeScript",
       "url": "https://github.com/microsoft/vscode",
-      "updated_at": "2026-12-02T20:04:02Z",
+      "updated_at": "2026-12-09T09:27:07Z",
       "created_at": "2015-09-03T20:23:38Z",
       "topics": [
         "editor",
@@ -839,16 +839,16 @@
         "typescript",
         "visual-studio-code"
       ],
-      "open_issues": 21981
+      "open_issues": 22010
     },
     {
       "name": "ultraworkers/claw-code",
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
-      "stars": 194683,
-      "forks": 106935,
+      "stars": 194640,
+      "forks": 106803,
       "language": "Rust",
       "url": "https://github.com/ultraworkers/claw-code",
-      "updated_at": "2026-12-02T19:23:16Z",
+      "updated_at": "2026-12-09T09:39:08Z",
       "created_at": "2026-03-31T08:58:08Z",
       "topics": [],
       "open_issues": 6
@@ -856,11 +856,11 @@
     {
       "name": "521xueweihan/HelloGitHub",
       "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
-      "stars": 192594,
-      "forks": 13448,
+      "stars": 194000,
+      "forks": 13494,
       "language": "Python",
       "url": "https://github.com/521xueweihan/HelloGitHub",
-      "updated_at": "2026-12-02T19:58:37Z",
+      "updated_at": "2026-12-09T09:55:06Z",
       "created_at": "2016-05-04T06:24:11Z",
       "topics": [
         "awesome",
@@ -868,16 +868,16 @@
         "hellogithub",
         "python"
       ],
-      "open_issues": 1629
+      "open_issues": 1789
     },
     {
       "name": "ohmyzsh/ohmyzsh",
       "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
-      "stars": 191090,
-      "forks": 27040,
+      "stars": 191245,
+      "forks": 27033,
       "language": "Shell",
       "url": "https://github.com/ohmyzsh/ohmyzsh",
-      "updated_at": "2026-12-02T20:06:15Z",
+      "updated_at": "2026-12-09T09:44:31Z",
       "created_at": "2009-08-28T18:15:37Z",
       "topics": [
         "cli",
@@ -896,16 +896,16 @@
         "zsh",
         "zsh-configuration"
       ],
-      "open_issues": 108
+      "open_issues": 93
     },
     {
       "name": "ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "stars": 188874,
-      "forks": 19342,
+      "stars": 189695,
+      "forks": 19490,
       "language": "Go",
       "url": "https://github.com/ollama/ollama",
-      "updated_at": "2026-12-02T20:17:17Z",
+      "updated_at": "2026-12-09T09:54:19Z",
       "created_at": "2023-06-26T19:39:32Z",
       "topics": [
         "deepseek",
@@ -923,40 +923,49 @@
         "ollama",
         "qwen"
       ],
-      "open_issues": 4917
+      "open_issues": 5036
     },
     {
       "name": "Significant-Gravitas/AutoGPT",
-      "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
-      "stars": 188254,
-      "forks": 45807,
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "stars": 188384,
+      "forks": 45814,
       "language": "Python",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "updated_at": "2026-12-02T20:10:37Z",
+      "updated_at": "2026-12-09T09:15:20Z",
       "created_at": "2023-03-16T09:21:07Z",
       "topics": [
         "agentic-ai",
+        "agentic-workflow",
         "agents",
         "ai",
+        "ai-agent-builder",
+        "ai-agents",
         "artificial-intelligence",
+        "automation",
         "autonomous-agents",
         "claude",
         "gpt",
-        "llama-api",
         "llm",
+        "mcp",
+        "mcp-client",
+        "n8n-alternative",
+        "no-code",
         "openai",
-        "python"
+        "python",
+        "self-hosted",
+        "workflow-automation"
       ],
-      "open_issues": 837
+      "open_issues": 861
     },
     {
       "name": "jackfrued/Python-100-Days",
       "description": "Python - 100天从新手到大师",
-      "stars": 188102,
-      "forks": 55648,
+      "stars": 188176,
+      "forks": 55629,
       "language": "Jupyter Notebook",
       "url": "https://github.com/jackfrued/Python-100-Days",
-      "updated_at": "2026-12-02T19:22:10Z",
+      "updated_at": "2026-12-09T09:35:53Z",
       "created_at": "2018-03-01T16:05:52Z",
       "topics": [],
       "open_issues": 723
@@ -964,11 +973,11 @@
     {
       "name": "CyC2018/CS-Notes",
       "description": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计",
-      "stars": 186636,
-      "forks": 50565,
+      "stars": 186691,
+      "forks": 50547,
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes",
-      "updated_at": "2026-12-02T15:55:01Z",
+      "updated_at": "2026-12-09T09:31:59Z",
       "created_at": "2018-02-13T14:56:24Z",
       "topics": [
         "algorithm",
@@ -985,11 +994,11 @@
     {
       "name": "getify/You-Dont-Know-JS",
       "description": "A book series (2 published editions) on the JS language.",
-      "stars": 184852,
-      "forks": 33286,
+      "stars": 184861,
+      "forks": 33279,
       "language": "Unknown",
       "url": "https://github.com/getify/You-Dont-Know-JS",
-      "updated_at": "2026-12-02T19:57:19Z",
+      "updated_at": "2026-12-09T09:34:28Z",
       "created_at": "2013-11-16T02:37:24Z",
       "topics": [
         "async",
@@ -1011,11 +1020,11 @@
     {
       "name": "flutter/flutter",
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
-      "stars": 181561,
-      "forks": 31983,
+      "stars": 181702,
+      "forks": 32003,
       "language": "Dart",
       "url": "https://github.com/flutter/flutter",
-      "updated_at": "2026-12-02T19:42:41Z",
+      "updated_at": "2026-12-09T08:32:18Z",
       "created_at": "2015-03-06T22:54:58Z",
       "topics": [
         "android",
@@ -1038,16 +1047,16 @@
         "web-framework",
         "windows"
       ],
-      "open_issues": 13709
+      "open_issues": 13678
     },
     {
       "name": "f/prompts.chat",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "stars": 179124,
-      "forks": 22792,
+      "stars": 179610,
+      "forks": 22818,
       "language": "MDX",
       "url": "https://github.com/f/prompts.chat",
-      "updated_at": "2026-12-02T20:16:37Z",
+      "updated_at": "2026-12-09T09:53:33Z",
       "created_at": "2022-12-05T13:54:13Z",
       "topics": [
         "ai",
@@ -1069,34 +1078,34 @@
         "prompts-chat",
         "typescript"
       ],
-      "open_issues": 102
+      "open_issues": 105
     },
     {
       "name": "github/gitignore",
       "description": "A collection of useful .gitignore templates",
-      "stars": 176502,
-      "forks": 81970,
+      "stars": 176546,
+      "forks": 81947,
       "language": "Unknown",
       "url": "https://github.com/github/gitignore",
-      "updated_at": "2026-12-02T18:16:14Z",
+      "updated_at": "2026-12-09T09:07:26Z",
       "created_at": "2010-11-08T20:17:14Z",
       "topics": [
         "git",
         "gitignore"
       ],
-      "open_issues": 19
+      "open_issues": 20
     }
   ],
   "categories": {
     "AI/ML": [
       {
         "name": "morluto/rea",
-        "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-        "stars": 487184,
-        "forks": 117933,
+        "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+        "stars": 494156,
+        "forks": 119052,
         "language": "TypeScript",
         "url": "https://github.com/morluto/rea",
-        "updated_at": "2026-12-02T20:18:48Z",
+        "updated_at": "2026-12-09T09:54:31Z",
         "created_at": "2026-04-14T00:51:32Z",
         "topics": [
           "agent-skills",
@@ -1120,16 +1129,16 @@
           "touhou",
           "typescript"
         ],
-        "open_issues": 1173
+        "open_issues": 1298
       },
       {
         "name": "openclaw/openclaw",
         "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-        "stars": 395578,
-        "forks": 83067,
+        "stars": 395901,
+        "forks": 83134,
         "language": "TypeScript",
         "url": "https://github.com/openclaw/openclaw",
-        "updated_at": "2026-12-02T19:49:09Z",
+        "updated_at": "2026-12-09T09:51:00Z",
         "created_at": "2025-11-24T10:16:47Z",
         "topics": [
           "ai",
@@ -1140,16 +1149,16 @@
           "own-your-data",
           "personal"
         ],
-        "open_issues": 9659
+        "open_issues": 10108
       },
       {
         "name": "nilbuild/developer-roadmap",
         "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-        "stars": 373219,
-        "forks": 45597,
+        "stars": 373594,
+        "forks": 45783,
         "language": "TypeScript",
         "url": "https://github.com/nilbuild/developer-roadmap",
-        "updated_at": "2026-12-02T19:52:10Z",
+        "updated_at": "2026-12-09T09:47:41Z",
         "created_at": "2017-03-15T13:45:52Z",
         "topics": [
           "angular-roadmap",
@@ -1176,11 +1185,11 @@
       {
         "name": "obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 331319,
-        "forks": 29650,
+        "stars": 335207,
+        "forks": 29930,
         "language": "Shell",
         "url": "https://github.com/obra/superpowers",
-        "updated_at": "2026-12-02T20:16:11Z",
+        "updated_at": "2026-12-09T09:53:54Z",
         "created_at": "2025-10-09T19:45:18Z",
         "topics": [
           "ai",
@@ -1192,16 +1201,16 @@
           "subagent-driven-development",
           "superpowers"
         ],
-        "open_issues": 383
+        "open_issues": 380
       },
       {
         "name": "affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "stars": 315210,
-        "forks": 46206,
+        "stars": 319817,
+        "forks": 46841,
         "language": "JavaScript",
         "url": "https://github.com/affaan-m/ECC",
-        "updated_at": "2026-12-02T20:18:39Z",
+        "updated_at": "2026-12-09T09:53:27Z",
         "created_at": "2026-01-18T00:51:51Z",
         "topics": [
           "ai-agents",
@@ -1213,16 +1222,16 @@
           "mcp",
           "productivity"
         ],
-        "open_issues": 263
+        "open_issues": 300
       },
       {
         "name": "deepseek-ai/deepseek-harness",
         "description": "DeepSeek Harness: Everything is a Plugin.",
-        "stars": 290133,
-        "forks": 36352,
+        "stars": 292568,
+        "forks": 36757,
         "language": "TypeScript",
         "url": "https://github.com/deepseek-ai/deepseek-harness",
-        "updated_at": "2026-12-02T20:10:53Z",
+        "updated_at": "2026-12-09T09:39:17Z",
         "created_at": "2026-08-13T11:56:32Z",
         "topics": [
           "ai-agents",
@@ -1235,11 +1244,11 @@
       {
         "name": "NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 267770,
-        "forks": 60983,
+        "stars": 269494,
+        "forks": 61505,
         "language": "Python",
         "url": "https://github.com/NousResearch/hermes-agent",
-        "updated_at": "2026-12-02T20:11:43Z",
+        "updated_at": "2026-12-09T09:53:57Z",
         "created_at": "2025-07-22T22:22:28Z",
         "topics": [
           "ai",
@@ -1256,16 +1265,16 @@
           "nous-research",
           "openai"
         ],
-        "open_issues": 54059
+        "open_issues": 54751
       },
       {
         "name": "firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 215248,
-        "forks": 11476,
+        "stars": 218514,
+        "forks": 11534,
         "language": "TypeScript",
         "url": "https://github.com/firecrawl/firecrawl",
-        "updated_at": "2026-12-02T20:15:49Z",
+        "updated_at": "2026-12-09T09:46:00Z",
         "created_at": "2024-04-15T21:02:29Z",
         "topics": [
           "ai",
@@ -1288,16 +1297,16 @@
           "web-search",
           "webscraping"
         ],
-        "open_issues": 867
+        "open_issues": 929
       },
       {
         "name": "n8n-io/n8n",
         "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-        "stars": 212874,
-        "forks": 61735,
+        "stars": 213605,
+        "forks": 61790,
         "language": "TypeScript",
         "url": "https://github.com/n8n-io/n8n",
-        "updated_at": "2026-12-02T19:56:38Z",
+        "updated_at": "2026-12-09T09:52:09Z",
         "created_at": "2019-06-22T09:24:21Z",
         "topics": [
           "ai",
@@ -1321,16 +1330,16 @@
           "workflow",
           "workflow-automation"
         ],
-        "open_issues": 1322
+        "open_issues": 1363
       },
       {
         "name": "DigitalPlatDev/FreeDomain",
         "description": "Free domain registration and practical DNS learning resources for everyone.",
-        "stars": 209898,
-        "forks": 4716,
+        "stars": 210575,
+        "forks": 4727,
         "language": "Markdown",
         "url": "https://github.com/DigitalPlatDev/FreeDomain",
-        "updated_at": "2026-12-02T19:33:38Z",
+        "updated_at": "2026-12-09T09:45:26Z",
         "created_at": "2024-05-30T13:23:00Z",
         "topics": [
           "digitalplat",
@@ -1354,11 +1363,11 @@
       {
         "name": "DietrichGebert/ponytail",
         "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "stars": 203586,
-        "forks": 11665,
+        "stars": 207532,
+        "forks": 12015,
         "language": "JavaScript",
         "url": "https://github.com/DietrichGebert/ponytail",
-        "updated_at": "2026-12-02T20:17:20Z",
+        "updated_at": "2026-12-09T09:54:22Z",
         "created_at": "2026-06-12T00:52:37Z",
         "topics": [
           "agent-skills",
@@ -1372,16 +1381,16 @@
           "prompt-engineering",
           "yagni"
         ],
-        "open_issues": 374
+        "open_issues": 391
       },
       {
         "name": "tensorflow/tensorflow",
         "description": "An Open Source Machine Learning Framework for Everyone",
-        "stars": 201981,
-        "forks": 77312,
+        "stars": 201465,
+        "forks": 77330,
         "language": "C++",
         "url": "https://github.com/tensorflow/tensorflow",
-        "updated_at": "2026-12-02T19:39:29Z",
+        "updated_at": "2026-12-09T08:09:26Z",
         "created_at": "2015-11-07T01:19:20Z",
         "topics": [
           "deep-learning",
@@ -1393,16 +1402,16 @@
           "python",
           "tensorflow"
         ],
-        "open_issues": 3456
+        "open_issues": 3519
       },
       {
         "name": "microsoft/markitdown",
         "description": "Python tool for converting files and office documents to Markdown.",
-        "stars": 199488,
-        "forks": 15181,
+        "stars": 200527,
+        "forks": 15330,
         "language": "Python",
         "url": "https://github.com/microsoft/markitdown",
-        "updated_at": "2026-12-02T20:12:11Z",
+        "updated_at": "2026-12-09T09:52:32Z",
         "created_at": "2024-11-13T19:56:40Z",
         "topics": [
           "autogen",
@@ -1413,16 +1422,16 @@
           "openai",
           "pdf"
         ],
-        "open_issues": 860
+        "open_issues": 908
       },
       {
         "name": "ollama/ollama",
         "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-        "stars": 188874,
-        "forks": 19342,
+        "stars": 189695,
+        "forks": 19490,
         "language": "Go",
         "url": "https://github.com/ollama/ollama",
-        "updated_at": "2026-12-02T20:17:17Z",
+        "updated_at": "2026-12-09T09:54:19Z",
         "created_at": "2023-06-26T19:39:32Z",
         "topics": [
           "deepseek",
@@ -1440,40 +1449,49 @@
           "ollama",
           "qwen"
         ],
-        "open_issues": 4917
+        "open_issues": 5036
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
-        "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
-        "stars": 188254,
-        "forks": 45807,
+        "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+        "stars": 188384,
+        "forks": 45814,
         "language": "Python",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
-        "updated_at": "2026-12-02T20:10:37Z",
+        "updated_at": "2026-12-09T09:15:20Z",
         "created_at": "2023-03-16T09:21:07Z",
         "topics": [
           "agentic-ai",
+          "agentic-workflow",
           "agents",
           "ai",
+          "ai-agent-builder",
+          "ai-agents",
           "artificial-intelligence",
+          "automation",
           "autonomous-agents",
           "claude",
           "gpt",
-          "llama-api",
           "llm",
+          "mcp",
+          "mcp-client",
+          "n8n-alternative",
+          "no-code",
           "openai",
-          "python"
+          "python",
+          "self-hosted",
+          "workflow-automation"
         ],
-        "open_issues": 837
+        "open_issues": 861
       },
       {
         "name": "getify/You-Dont-Know-JS",
         "description": "A book series (2 published editions) on the JS language.",
-        "stars": 184852,
-        "forks": 33286,
+        "stars": 184861,
+        "forks": 33279,
         "language": "Unknown",
         "url": "https://github.com/getify/You-Dont-Know-JS",
-        "updated_at": "2026-12-02T19:57:19Z",
+        "updated_at": "2026-12-09T09:34:28Z",
         "created_at": "2013-11-16T02:37:24Z",
         "topics": [
           "async",
@@ -1495,11 +1513,11 @@
       {
         "name": "f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "stars": 179124,
-        "forks": 22792,
+        "stars": 179610,
+        "forks": 22818,
         "language": "MDX",
         "url": "https://github.com/f/prompts.chat",
-        "updated_at": "2026-12-02T20:16:37Z",
+        "updated_at": "2026-12-09T09:53:33Z",
         "created_at": "2022-12-05T13:54:13Z",
         "topics": [
           "ai",
@@ -1521,16 +1539,16 @@
           "prompts-chat",
           "typescript"
         ],
-        "open_issues": 102
+        "open_issues": 105
       },
       {
         "name": "huggingface/transformers",
         "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-        "stars": 169538,
-        "forks": 35381,
+        "stars": 169795,
+        "forks": 35448,
         "language": "Python",
         "url": "https://github.com/huggingface/transformers",
-        "updated_at": "2026-12-02T18:35:20Z",
+        "updated_at": "2026-12-09T09:24:45Z",
         "created_at": "2018-10-29T13:56:00Z",
         "topics": [
           "audio",
@@ -1553,16 +1571,49 @@
           "transformer",
           "vlm"
         ],
-        "open_issues": 1237
+        "open_issues": 1279
+      },
+      {
+        "name": "stablyai/orca",
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "stars": 168057,
+        "forks": 10796,
+        "language": "TypeScript",
+        "url": "https://github.com/stablyai/orca",
+        "updated_at": "2026-12-09T09:55:19Z",
+        "created_at": "2026-03-17T03:28:57Z",
+        "topics": [
+          "agent-ide",
+          "ai-agents",
+          "automation",
+          "bot",
+          "claude-code",
+          "codex",
+          "ghostty",
+          "grok-bot",
+          "hermes-agent",
+          "mobile-app",
+          "muse",
+          "openclaw",
+          "opencode",
+          "orchestration",
+          "pi",
+          "runtime",
+          "swarm",
+          "terminal",
+          "worktrees",
+          "yc-backed"
+        ],
+        "open_issues": 12414
       },
       {
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "description": "Stable Diffusion web UI",
-        "stars": 165419,
-        "forks": 30976,
+        "stars": 165423,
+        "forks": 30955,
         "language": "Python",
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
-        "updated_at": "2026-12-02T18:46:47Z",
+        "updated_at": "2026-12-09T09:36:37Z",
         "created_at": "2022-08-22T14:05:26Z",
         "topics": [
           "ai",
@@ -1587,11 +1638,11 @@
       {
         "name": "langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 162302,
-        "forks": 25632,
+        "stars": 162723,
+        "forks": 25726,
         "language": "Python",
         "url": "https://github.com/langgenius/dify",
-        "updated_at": "2026-12-02T20:15:49Z",
+        "updated_at": "2026-12-09T09:50:58Z",
         "created_at": "2023-04-12T07:40:24Z",
         "topics": [
           "agent",
@@ -1614,102 +1665,16 @@
           "skills",
           "workflow"
         ],
-        "open_issues": 1358
-      },
-      {
-        "name": "open-webui/open-webui",
-        "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 160075,
-        "forks": 23225,
-        "language": "Svelte",
-        "url": "https://github.com/open-webui/open-webui",
-        "updated_at": "2026-12-02T19:58:55Z",
-        "created_at": "2023-10-06T22:08:27Z",
-        "topics": [
-          "ai",
-          "llm",
-          "llm-ui",
-          "llm-webui",
-          "llms",
-          "mcp",
-          "ollama",
-          "ollama-webui",
-          "open-webui",
-          "openai",
-          "openapi",
-          "rag",
-          "self-hosted",
-          "ui",
-          "webui"
-        ],
-        "open_issues": 247
-      },
-      {
-        "name": "Snailclimb/JavaGuide",
-        "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-        "stars": 159776,
-        "forks": 46083,
-        "language": "JavaScript",
-        "url": "https://github.com/Snailclimb/JavaGuide",
-        "updated_at": "2026-12-02T20:10:48Z",
-        "created_at": "2018-05-07T13:27:00Z",
-        "topics": [
-          "agent",
-          "ai",
-          "context-engineering",
-          "deepseek",
-          "interview",
-          "java",
-          "mcp",
-          "mysql",
-          "redis",
-          "redisson",
-          "skills",
-          "springai",
-          "system-design"
-        ],
-        "open_issues": 22
-      },
-      {
-        "name": "farion1231/cc-switch",
-        "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-        "stars": 158756,
-        "forks": 10362,
-        "language": "Rust",
-        "url": "https://github.com/farion1231/cc-switch",
-        "updated_at": "2026-12-02T19:51:28Z",
-        "created_at": "2025-08-04T14:16:16Z",
-        "topics": [
-          "ai-tools",
-          "claude-code",
-          "codex",
-          "deepseek-harness",
-          "desktop-app",
-          "grok",
-          "grokbuild",
-          "hermes",
-          "kimi-code",
-          "mcp",
-          "open-source",
-          "opencode",
-          "pi",
-          "provider-management",
-          "rust",
-          "skills",
-          "skills-management",
-          "tauri",
-          "wsl-support"
-        ],
-        "open_issues": 773
+        "open_issues": 1441
       },
       {
         "name": "nextlevelbuilder/ui-ux-pro-max-skill",
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-        "stars": 157549,
-        "forks": 16600,
+        "stars": 161418,
+        "forks": 16961,
         "language": "Python",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-        "updated_at": "2026-12-02T20:08:34Z",
+        "updated_at": "2026-12-09T09:50:57Z",
         "created_at": "2025-11-30T11:36:31Z",
         "topics": [
           "ai-skills",
@@ -1732,35 +1697,102 @@
           "uikit",
           "windsurf-ai"
         ],
-        "open_issues": 91
+        "open_issues": 90
       },
       {
-        "name": "langflow-ai/langflow",
-        "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-        "stars": 157072,
-        "forks": 10483,
-        "language": "Python",
-        "url": "https://github.com/langflow-ai/langflow",
-        "updated_at": "2026-12-02T20:11:06Z",
-        "created_at": "2023-02-08T22:28:03Z",
+        "name": "open-webui/open-webui",
+        "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+        "stars": 160597,
+        "forks": 23299,
+        "language": "Svelte",
+        "url": "https://github.com/open-webui/open-webui",
+        "updated_at": "2026-12-09T09:34:28Z",
+        "created_at": "2023-10-06T22:08:27Z",
         "topics": [
-          "agents",
-          "chatgpt",
-          "generative-ai",
-          "large-language-models",
-          "multiagent",
-          "react-flow"
+          "ai",
+          "llm",
+          "llm-ui",
+          "llm-webui",
+          "llms",
+          "mcp",
+          "ollama",
+          "ollama-webui",
+          "open-webui",
+          "openai",
+          "openapi",
+          "rag",
+          "self-hosted",
+          "ui",
+          "webui"
         ],
-        "open_issues": 1399
+        "open_issues": 206
+      },
+      {
+        "name": "farion1231/cc-switch",
+        "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+        "stars": 160095,
+        "forks": 10429,
+        "language": "Rust",
+        "url": "https://github.com/farion1231/cc-switch",
+        "updated_at": "2026-12-09T09:54:49Z",
+        "created_at": "2025-08-04T14:16:16Z",
+        "topics": [
+          "ai-tools",
+          "claude-code",
+          "codex",
+          "deepseek-harness",
+          "desktop-app",
+          "grok",
+          "grokbuild",
+          "hermes",
+          "kimi-code",
+          "mcp",
+          "open-source",
+          "opencode",
+          "pi",
+          "provider-management",
+          "rust",
+          "skills",
+          "skills-management",
+          "tauri",
+          "wsl-support"
+        ],
+        "open_issues": 729
+      },
+      {
+        "name": "Snailclimb/JavaGuide",
+        "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
+        "stars": 159834,
+        "forks": 46070,
+        "language": "JavaScript",
+        "url": "https://github.com/Snailclimb/JavaGuide",
+        "updated_at": "2026-12-09T09:37:12Z",
+        "created_at": "2018-05-07T13:27:00Z",
+        "topics": [
+          "agent",
+          "ai",
+          "context-engineering",
+          "deepseek",
+          "interview",
+          "java",
+          "mcp",
+          "mysql",
+          "redis",
+          "redisson",
+          "skills",
+          "springai",
+          "system-design"
+        ],
+        "open_issues": 22
       },
       {
         "name": "Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-        "stars": 156250,
-        "forks": 15026,
+        "stars": 158835,
+        "forks": 15297,
         "language": "Python",
         "url": "https://github.com/Graphify-Labs/graphify",
-        "updated_at": "2026-12-02T20:17:26Z",
+        "updated_at": "2026-12-09T09:53:15Z",
         "created_at": "2026-04-03T15:49:07Z",
         "topics": [
           "ai-agents",
@@ -1784,16 +1816,35 @@
           "skills",
           "tree-sitter"
         ],
-        "open_issues": 1770
+        "open_issues": 1899
+      },
+      {
+        "name": "langflow-ai/langflow",
+        "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+        "stars": 157179,
+        "forks": 10513,
+        "language": "Python",
+        "url": "https://github.com/langflow-ai/langflow",
+        "updated_at": "2026-12-09T07:49:48Z",
+        "created_at": "2023-02-08T22:28:03Z",
+        "topics": [
+          "agents",
+          "chatgpt",
+          "generative-ai",
+          "large-language-models",
+          "multiagent",
+          "react-flow"
+        ],
+        "open_issues": 1442
       },
       {
         "name": "github/spec-kit",
         "description": "💫 Toolkit to help you get started with SDD or any other process!",
-        "stars": 153487,
-        "forks": 13786,
+        "stars": 154688,
+        "forks": 13889,
         "language": "Python",
         "url": "https://github.com/github/spec-kit",
-        "updated_at": "2026-12-02T20:15:51Z",
+        "updated_at": "2026-12-09T09:52:49Z",
         "created_at": "2025-08-21T22:54:31Z",
         "topics": [
           "ai",
@@ -1804,49 +1855,35 @@
           "spec",
           "spec-driven"
         ],
-        "open_issues": 254
+        "open_issues": 265
       },
       {
-        "name": "stablyai/orca",
-        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "stars": 151424,
-        "forks": 9736,
-        "language": "TypeScript",
-        "url": "https://github.com/stablyai/orca",
-        "updated_at": "2026-12-02T20:16:47Z",
-        "created_at": "2026-03-17T03:28:57Z",
+        "name": "Comfy-Org/ComfyUI",
+        "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+        "stars": 150599,
+        "forks": 18054,
+        "language": "Python",
+        "url": "https://github.com/Comfy-Org/ComfyUI",
+        "updated_at": "2026-12-09T09:48:45Z",
+        "created_at": "2023-01-17T03:15:56Z",
         "topics": [
-          "agent-ide",
-          "ai-agents",
-          "automation",
-          "bot",
-          "claude-code",
-          "codex",
-          "ghostty",
-          "grok-bot",
-          "hermes-agent",
-          "mobile-app",
-          "muse",
-          "openclaw",
-          "opencode",
-          "orchestration",
-          "pi",
-          "runtime",
-          "swarm",
-          "terminal",
-          "worktrees",
-          "yc-backed"
+          "ai",
+          "comfy",
+          "comfyui",
+          "python",
+          "pytorch",
+          "stable-diffusion"
         ],
-        "open_issues": 10435
+        "open_issues": 5779
       },
       {
         "name": "langchain-ai/langchain",
         "description": "The agent engineering platform.",
-        "stars": 150308,
-        "forks": 25221,
+        "stars": 150581,
+        "forks": 25263,
         "language": "Python",
         "url": "https://github.com/langchain-ai/langchain",
-        "updated_at": "2026-12-02T20:14:08Z",
+        "updated_at": "2026-12-09T09:48:36Z",
         "created_at": "2022-10-17T02:58:36Z",
         "topics": [
           "agents",
@@ -1870,35 +1907,16 @@
           "rag",
           "typescript"
         ],
-        "open_issues": 812
-      },
-      {
-        "name": "Comfy-Org/ComfyUI",
-        "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-        "stars": 149645,
-        "forks": 17902,
-        "language": "Python",
-        "url": "https://github.com/Comfy-Org/ComfyUI",
-        "updated_at": "2026-12-02T20:08:39Z",
-        "created_at": "2023-01-17T03:15:56Z",
-        "topics": [
-          "ai",
-          "comfy",
-          "comfyui",
-          "python",
-          "pytorch",
-          "stable-diffusion"
-        ],
-        "open_issues": 5697
+        "open_issues": 825
       },
       {
         "name": "harry0703/MoneyPrinterTurbo",
         "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-        "stars": 147276,
-        "forks": 23766,
+        "stars": 148484,
+        "forks": 24011,
         "language": "Python",
         "url": "https://github.com/harry0703/MoneyPrinterTurbo",
-        "updated_at": "2026-12-02T20:11:35Z",
+        "updated_at": "2026-12-09T09:53:21Z",
         "created_at": "2024-03-11T02:57:34Z",
         "topics": [
           "ai-video-generator",
@@ -1916,16 +1934,16 @@
           "workflow-automation",
           "youtube-shorts"
         ],
-        "open_issues": 90
+        "open_issues": 103
       },
       {
         "name": "Shubhamsaboo/awesome-llm-apps",
         "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-        "stars": 146614,
-        "forks": 21621,
+        "stars": 147383,
+        "forks": 21770,
         "language": "Python",
         "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
-        "updated_at": "2026-12-02T20:18:24Z",
+        "updated_at": "2026-12-09T09:45:03Z",
         "created_at": "2024-04-29T05:30:25Z",
         "topics": [
           "agents",
@@ -1933,16 +1951,16 @@
           "python",
           "rag"
         ],
-        "open_issues": 49
+        "open_issues": 39
       },
       {
         "name": "x1xhlol/system-prompts-and-models-of-ai-tools",
         "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
-        "stars": 144976,
-        "forks": 34602,
+        "stars": 145108,
+        "forks": 34587,
         "language": "Unknown",
         "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
-        "updated_at": "2026-12-02T20:08:16Z",
+        "updated_at": "2026-12-09T09:54:21Z",
         "created_at": "2025-03-05T16:38:29Z",
         "topics": [
           "ai",
@@ -1966,16 +1984,16 @@
           "windsurf",
           "windsurf-ai"
         ],
-        "open_issues": 161
+        "open_issues": 159
       },
       {
         "name": "garrytan/gstack",
         "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-        "stars": 143269,
-        "forks": 21140,
+        "stars": 142985,
+        "forks": 21279,
         "language": "TypeScript",
         "url": "https://github.com/garrytan/gstack",
-        "updated_at": "2026-12-02T19:59:52Z",
+        "updated_at": "2026-12-09T09:44:02Z",
         "created_at": "2026-03-11T21:22:45Z",
         "topics": [
           "agent-skills",
@@ -1984,16 +2002,16 @@
           "code-review",
           "codex"
         ],
-        "open_issues": 46
+        "open_issues": 41
       },
       {
         "name": "shadcn-ui/ui",
         "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
-        "stars": 129792,
-        "forks": 11462,
+        "stars": 130317,
+        "forks": 11539,
         "language": "TypeScript",
         "url": "https://github.com/shadcn-ui/ui",
-        "updated_at": "2026-12-02T20:00:54Z",
+        "updated_at": "2026-12-09T09:50:50Z",
         "created_at": "2023-01-04T12:43:27Z",
         "topics": [
           "ai",
@@ -2014,16 +2032,16 @@
           "ui",
           "vite"
         ],
-        "open_issues": 1749
+        "open_issues": 1760
       },
       {
         "name": "kubernetes/kubernetes",
         "description": "Production-Grade Container Scheduling and Management",
-        "stars": 129525,
-        "forks": 45051,
+        "stars": 129016,
+        "forks": 45085,
         "language": "Go",
         "url": "https://github.com/kubernetes/kubernetes",
-        "updated_at": "2026-12-02T19:54:55Z",
+        "updated_at": "2026-12-09T09:23:05Z",
         "created_at": "2014-06-06T22:56:04Z",
         "topics": [
           "cncf",
@@ -2031,16 +2049,81 @@
           "go",
           "kubernetes"
         ],
-        "open_issues": 3324
+        "open_issues": 3443
+      },
+      {
+        "name": "Leonxlnx/taste-skill",
+        "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+        "stars": 127382,
+        "forks": 8651,
+        "language": "JavaScript",
+        "url": "https://github.com/Leonxlnx/taste-skill",
+        "updated_at": "2026-12-09T09:53:46Z",
+        "created_at": "2026-02-19T21:44:05Z",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "anti-slop",
+          "claude-code",
+          "codex",
+          "cursor",
+          "design-system",
+          "frontend",
+          "landing-page",
+          "ui-design",
+          "web-design"
+        ],
+        "open_issues": 35
+      },
+      {
+        "name": "TauricResearch/TradingAgents",
+        "description": "TradingAgents: Towards Agentic Finance Research",
+        "stars": 125872,
+        "forks": 24055,
+        "language": "TypeScript",
+        "url": "https://github.com/TauricResearch/TradingAgents",
+        "updated_at": "2026-12-09T09:54:03Z",
+        "created_at": "2024-12-28T03:31:08Z",
+        "topics": [
+          "agent",
+          "finance",
+          "llm",
+          "multiagent",
+          "trading"
+        ],
+        "open_issues": 161
+      },
+      {
+        "name": "JuliusBrussee/caveman",
+        "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+        "stars": 125721,
+        "forks": 7378,
+        "language": "Go",
+        "url": "https://github.com/JuliusBrussee/caveman",
+        "updated_at": "2026-12-09T09:46:21Z",
+        "created_at": "2026-04-04T10:03:00Z",
+        "topics": [
+          "ai",
+          "anthropic",
+          "caveman",
+          "claude",
+          "claude-code",
+          "llm",
+          "meme",
+          "prompt-engineering",
+          "skill",
+          "tokens"
+        ],
+        "open_issues": 147
       },
       {
         "name": "microsoft/generative-ai-for-beginners",
         "description": "21 Lessons, Get Started Building with Generative AI ",
-        "stars": 124729,
-        "forks": 67389,
+        "stars": 125116,
+        "forks": 67648,
         "language": "Jupyter Notebook",
         "url": "https://github.com/microsoft/generative-ai-for-beginners",
-        "updated_at": "2026-12-02T20:12:38Z",
+        "updated_at": "2026-12-09T09:38:53Z",
         "created_at": "2023-06-19T16:28:59Z",
         "topics": [
           "ai",
@@ -2058,83 +2141,50 @@
           "semantic-search",
           "transformers"
         ],
-        "open_issues": 4
+        "open_issues": 6
       },
       {
-        "name": "Leonxlnx/taste-skill",
-        "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-        "stars": 124637,
-        "forks": 8439,
-        "language": "JavaScript",
-        "url": "https://github.com/Leonxlnx/taste-skill",
-        "updated_at": "2026-12-02T20:11:26Z",
-        "created_at": "2026-02-19T21:44:05Z",
-        "topics": [
-          "agent-skills",
-          "ai-agents",
-          "anti-slop",
-          "claude-code",
-          "codex",
-          "cursor",
-          "design-system",
-          "frontend",
-          "landing-page",
-          "ui-design",
-          "web-design"
-        ],
-        "open_issues": 33
-      },
-      {
-        "name": "JuliusBrussee/caveman",
-        "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-        "stars": 124442,
-        "forks": 7291,
-        "language": "Go",
-        "url": "https://github.com/JuliusBrussee/caveman",
-        "updated_at": "2026-12-02T20:18:34Z",
-        "created_at": "2026-04-04T10:03:00Z",
+        "name": "debpalash/VoiceStudio",
+        "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "stars": 124910,
+        "forks": 14038,
+        "language": "Python",
+        "url": "https://github.com/debpalash/VoiceStudio",
+        "updated_at": "2026-12-09T09:53:28Z",
+        "created_at": "2026-04-09T21:40:26Z",
         "topics": [
           "ai",
-          "anthropic",
-          "caveman",
-          "claude",
-          "claude-code",
-          "llm",
-          "meme",
-          "prompt-engineering",
-          "skill",
-          "tokens"
+          "audiobook",
+          "cuda",
+          "dubbing",
+          "elevenlabs-alternative",
+          "huggingface",
+          "local-first",
+          "mlx",
+          "omnivoice-studio",
+          "speech-to-text",
+          "text-to-speech",
+          "transcription",
+          "translate",
+          "tts",
+          "voice-ai",
+          "voice-cloning",
+          "voice-generation",
+          "voicestudio",
+          "workflow"
         ],
-        "open_issues": 141
-      },
-      {
-        "name": "TauricResearch/TradingAgents",
-        "description": "TradingAgents: Towards Agentic Finance Research",
-        "stars": 124422,
-        "forks": 23787,
-        "language": "TypeScript",
-        "url": "https://github.com/TauricResearch/TradingAgents",
-        "updated_at": "2026-12-02T19:59:43Z",
-        "created_at": "2024-12-28T03:31:08Z",
-        "topics": [
-          "agent",
-          "finance",
-          "llm",
-          "multiagent",
-          "trading"
-        ],
-        "open_issues": 168
+        "open_issues": 44
       }
     ],
     "Web": [
       {
         "name": "morluto/rea",
-        "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-        "stars": 487184,
-        "forks": 117933,
+        "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+        "stars": 494156,
+        "forks": 119052,
         "language": "TypeScript",
         "url": "https://github.com/morluto/rea",
-        "updated_at": "2026-12-02T20:18:48Z",
+        "updated_at": "2026-12-09T09:54:31Z",
         "created_at": "2026-04-14T00:51:32Z",
         "topics": [
           "agent-skills",
@@ -2158,16 +2208,16 @@
           "touhou",
           "typescript"
         ],
-        "open_issues": 1173
+        "open_issues": 1298
       },
       {
         "name": "freeCodeCamp/freeCodeCamp",
         "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-        "stars": 459870,
-        "forks": 47357,
+        "stars": 460104,
+        "forks": 47398,
         "language": "TypeScript",
         "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-        "updated_at": "2026-12-02T19:51:08Z",
+        "updated_at": "2026-12-09T09:35:12Z",
         "created_at": "2014-12-24T17:49:19Z",
         "topics": [
           "careers",
@@ -2186,16 +2236,16 @@
           "react",
           "teachers"
         ],
-        "open_issues": 147
+        "open_issues": 136
       },
       {
         "name": "donnemartin/system-design-primer",
         "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
-        "stars": 380101,
-        "forks": 59446,
+        "stars": 379826,
+        "forks": 59504,
         "language": "Python",
         "url": "https://github.com/donnemartin/system-design-primer",
-        "updated_at": "2026-12-02T20:18:21Z",
+        "updated_at": "2026-12-09T09:35:14Z",
         "created_at": "2017-02-26T16:15:28Z",
         "topics": [
           "design",
@@ -2212,16 +2262,16 @@
           "web-application",
           "webapp"
         ],
-        "open_issues": 650
+        "open_issues": 654
       },
       {
         "name": "nilbuild/developer-roadmap",
         "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-        "stars": 373219,
-        "forks": 45597,
+        "stars": 373594,
+        "forks": 45783,
         "language": "TypeScript",
         "url": "https://github.com/nilbuild/developer-roadmap",
-        "updated_at": "2026-12-02T19:52:10Z",
+        "updated_at": "2026-12-09T09:47:41Z",
         "created_at": "2017-03-15T13:45:52Z",
         "topics": [
           "angular-roadmap",
@@ -2248,11 +2298,11 @@
       {
         "name": "practical-tutorials/project-based-learning",
         "description": "Curated list of project-based tutorials",
-        "stars": 290885,
-        "forks": 36888,
+        "stars": 291251,
+        "forks": 36926,
         "language": "Python",
         "url": "https://github.com/practical-tutorials/project-based-learning",
-        "updated_at": "2026-12-02T20:11:52Z",
+        "updated_at": "2026-12-09T09:12:15Z",
         "created_at": "2017-04-12T05:07:46Z",
         "topics": [
           "beginner-project",
@@ -2264,16 +2314,16 @@
           "tutorial",
           "webdevelopment"
         ],
-        "open_issues": 213
+        "open_issues": 217
       },
       {
         "name": "react/react",
         "description": "The library for web and native user interfaces.",
-        "stars": 253051,
-        "forks": 51962,
+        "stars": 252546,
+        "forks": 52149,
         "language": "JavaScript",
         "url": "https://github.com/react/react",
-        "updated_at": "2026-12-02T20:12:24Z",
+        "updated_at": "2026-12-09T09:46:23Z",
         "created_at": "2013-05-24T16:15:54Z",
         "topics": [
           "declarative",
@@ -2283,16 +2333,16 @@
           "react",
           "ui"
         ],
-        "open_issues": 1686
+        "open_issues": 1749
       },
       {
         "name": "firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 215248,
-        "forks": 11476,
+        "stars": 218514,
+        "forks": 11534,
         "language": "TypeScript",
         "url": "https://github.com/firecrawl/firecrawl",
-        "updated_at": "2026-12-02T20:15:49Z",
+        "updated_at": "2026-12-09T09:46:00Z",
         "created_at": "2024-04-15T21:02:29Z",
         "topics": [
           "ai",
@@ -2315,16 +2365,16 @@
           "web-search",
           "webscraping"
         ],
-        "open_issues": 867
+        "open_issues": 929
       },
       {
         "name": "vuejs/vue",
         "description": "This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core",
-        "stars": 212565,
-        "forks": 33668,
+        "stars": 211926,
+        "forks": 33735,
         "language": "TypeScript",
         "url": "https://github.com/vuejs/vue",
-        "updated_at": "2026-12-02T20:12:13Z",
+        "updated_at": "2026-12-09T09:27:16Z",
         "created_at": "2013-07-29T03:24:51Z",
         "topics": [
           "framework",
@@ -2332,16 +2382,16 @@
           "javascript",
           "vue"
         ],
-        "open_issues": 642
+        "open_issues": 640
       },
       {
         "name": "flutter/flutter",
         "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
-        "stars": 181561,
-        "forks": 31983,
+        "stars": 181702,
+        "forks": 32003,
         "language": "Dart",
         "url": "https://github.com/flutter/flutter",
-        "updated_at": "2026-12-02T19:42:41Z",
+        "updated_at": "2026-12-09T08:32:18Z",
         "created_at": "2015-03-06T22:54:58Z",
         "topics": [
           "android",
@@ -2364,16 +2414,16 @@
           "web-framework",
           "windows"
         ],
-        "open_issues": 13709
+        "open_issues": 13678
       },
       {
         "name": "f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "stars": 179124,
-        "forks": 22792,
+        "stars": 179610,
+        "forks": 22818,
         "language": "MDX",
         "url": "https://github.com/f/prompts.chat",
-        "updated_at": "2026-12-02T20:16:37Z",
+        "updated_at": "2026-12-09T09:53:33Z",
         "created_at": "2022-12-05T13:54:13Z",
         "topics": [
           "ai",
@@ -2395,16 +2445,16 @@
           "prompts-chat",
           "typescript"
         ],
-        "open_issues": 102
+        "open_issues": 105
       },
       {
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "description": "Stable Diffusion web UI",
-        "stars": 165419,
-        "forks": 30976,
+        "stars": 165423,
+        "forks": 30955,
         "language": "Python",
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
-        "updated_at": "2026-12-02T18:46:47Z",
+        "updated_at": "2026-12-09T09:36:37Z",
         "created_at": "2022-08-22T14:05:26Z",
         "topics": [
           "ai",
@@ -2429,11 +2479,11 @@
       {
         "name": "langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 162302,
-        "forks": 25632,
+        "stars": 162723,
+        "forks": 25726,
         "language": "Python",
         "url": "https://github.com/langgenius/dify",
-        "updated_at": "2026-12-02T20:15:49Z",
+        "updated_at": "2026-12-09T09:50:58Z",
         "created_at": "2023-04-12T07:40:24Z",
         "topics": [
           "agent",
@@ -2456,44 +2506,16 @@
           "skills",
           "workflow"
         ],
-        "open_issues": 1358
-      },
-      {
-        "name": "open-webui/open-webui",
-        "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 160075,
-        "forks": 23225,
-        "language": "Svelte",
-        "url": "https://github.com/open-webui/open-webui",
-        "updated_at": "2026-12-02T19:58:55Z",
-        "created_at": "2023-10-06T22:08:27Z",
-        "topics": [
-          "ai",
-          "llm",
-          "llm-ui",
-          "llm-webui",
-          "llms",
-          "mcp",
-          "ollama",
-          "ollama-webui",
-          "open-webui",
-          "openai",
-          "openapi",
-          "rag",
-          "self-hosted",
-          "ui",
-          "webui"
-        ],
-        "open_issues": 247
+        "open_issues": 1441
       },
       {
         "name": "nextlevelbuilder/ui-ux-pro-max-skill",
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-        "stars": 157549,
-        "forks": 16600,
+        "stars": 161418,
+        "forks": 16961,
         "language": "Python",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-        "updated_at": "2026-12-02T20:08:34Z",
+        "updated_at": "2026-12-09T09:50:57Z",
         "created_at": "2025-11-30T11:36:31Z",
         "topics": [
           "ai-skills",
@@ -2516,16 +2538,44 @@
           "uikit",
           "windsurf-ai"
         ],
-        "open_issues": 91
+        "open_issues": 90
+      },
+      {
+        "name": "open-webui/open-webui",
+        "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+        "stars": 160597,
+        "forks": 23299,
+        "language": "Svelte",
+        "url": "https://github.com/open-webui/open-webui",
+        "updated_at": "2026-12-09T09:34:28Z",
+        "created_at": "2023-10-06T22:08:27Z",
+        "topics": [
+          "ai",
+          "llm",
+          "llm-ui",
+          "llm-webui",
+          "llms",
+          "mcp",
+          "ollama",
+          "ollama-webui",
+          "open-webui",
+          "openai",
+          "openapi",
+          "rag",
+          "self-hosted",
+          "ui",
+          "webui"
+        ],
+        "open_issues": 206
       },
       {
         "name": "langflow-ai/langflow",
         "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-        "stars": 157072,
-        "forks": 10483,
+        "stars": 157179,
+        "forks": 10513,
         "language": "Python",
         "url": "https://github.com/langflow-ai/langflow",
-        "updated_at": "2026-12-02T20:11:06Z",
+        "updated_at": "2026-12-09T07:49:48Z",
         "created_at": "2023-02-08T22:28:03Z",
         "topics": [
           "agents",
@@ -2535,16 +2585,16 @@
           "multiagent",
           "react-flow"
         ],
-        "open_issues": 1399
+        "open_issues": 1442
       },
       {
         "name": "vercel/next.js",
         "description": "The React Framework",
-        "stars": 143923,
-        "forks": 32663,
+        "stars": 144065,
+        "forks": 32691,
         "language": "JavaScript",
         "url": "https://github.com/vercel/next.js",
-        "updated_at": "2026-12-02T19:43:51Z",
+        "updated_at": "2026-12-09T09:40:24Z",
         "created_at": "2016-10-05T23:32:51Z",
         "topics": [
           "blog",
@@ -2562,16 +2612,16 @@
           "universal",
           "vercel"
         ],
-        "open_issues": 4161
+        "open_issues": 4215
       },
       {
         "name": "shadcn-ui/ui",
         "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
-        "stars": 129792,
-        "forks": 11462,
+        "stars": 130317,
+        "forks": 11539,
         "language": "TypeScript",
         "url": "https://github.com/shadcn-ui/ui",
-        "updated_at": "2026-12-02T20:00:54Z",
+        "updated_at": "2026-12-09T09:50:50Z",
         "created_at": "2023-01-04T12:43:27Z",
         "topics": [
           "ai",
@@ -2592,37 +2642,16 @@
           "ui",
           "vite"
         ],
-        "open_issues": 1749
-      },
-      {
-        "name": "react/react-native",
-        "description": "A framework for building native applications using React",
-        "stars": 127034,
-        "forks": 25446,
-        "language": "C++",
-        "url": "https://github.com/react/react-native",
-        "updated_at": "2026-12-02T18:21:28Z",
-        "created_at": "2015-01-09T18:10:16Z",
-        "topics": [
-          "android",
-          "app-framework",
-          "cross-platform",
-          "ios",
-          "mobile",
-          "mobile-development",
-          "react",
-          "react-native"
-        ],
-        "open_issues": 1523
+        "open_issues": 1760
       },
       {
         "name": "Leonxlnx/taste-skill",
         "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-        "stars": 124637,
-        "forks": 8439,
+        "stars": 127382,
+        "forks": 8651,
         "language": "JavaScript",
         "url": "https://github.com/Leonxlnx/taste-skill",
-        "updated_at": "2026-12-02T20:11:26Z",
+        "updated_at": "2026-12-09T09:53:46Z",
         "created_at": "2026-02-19T21:44:05Z",
         "topics": [
           "agent-skills",
@@ -2637,18 +2666,39 @@
           "ui-design",
           "web-design"
         ],
-        "open_issues": 33
+        "open_issues": 35
+      },
+      {
+        "name": "react/react-native",
+        "description": "A framework for building native applications using React",
+        "stars": 127081,
+        "forks": 25484,
+        "language": "C++",
+        "url": "https://github.com/react/react-native",
+        "updated_at": "2026-12-09T09:07:11Z",
+        "created_at": "2015-01-09T18:10:16Z",
+        "topics": [
+          "android",
+          "app-framework",
+          "cross-platform",
+          "ios",
+          "mobile",
+          "mobile-development",
+          "react",
+          "react-native"
+        ],
+        "open_issues": 1592
       }
     ],
     "Mobile": [
       {
         "name": "morluto/rea",
-        "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-        "stars": 487184,
-        "forks": 117933,
+        "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+        "stars": 494156,
+        "forks": 119052,
         "language": "TypeScript",
         "url": "https://github.com/morluto/rea",
-        "updated_at": "2026-12-02T20:18:48Z",
+        "updated_at": "2026-12-09T09:54:31Z",
         "created_at": "2026-04-14T00:51:32Z",
         "topics": [
           "agent-skills",
@@ -2672,16 +2722,16 @@
           "touhou",
           "typescript"
         ],
-        "open_issues": 1173
+        "open_issues": 1298
       },
       {
         "name": "flutter/flutter",
         "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
-        "stars": 181561,
-        "forks": 31983,
+        "stars": 181702,
+        "forks": 32003,
         "language": "Dart",
         "url": "https://github.com/flutter/flutter",
-        "updated_at": "2026-12-02T19:42:41Z",
+        "updated_at": "2026-12-09T08:32:18Z",
         "created_at": "2015-03-06T22:54:58Z",
         "topics": [
           "android",
@@ -2704,71 +2754,16 @@
           "web-framework",
           "windows"
         ],
-        "open_issues": 13709
-      },
-      {
-        "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-        "stars": 157549,
-        "forks": 16600,
-        "language": "Python",
-        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-        "updated_at": "2026-12-02T20:08:34Z",
-        "created_at": "2025-11-30T11:36:31Z",
-        "topics": [
-          "ai-skills",
-          "antigravity",
-          "claude",
-          "claude-code",
-          "codex",
-          "command-line",
-          "copilot",
-          "cursor-ai",
-          "html5",
-          "kiro",
-          "landing-page",
-          "mobile-ui",
-          "qoder",
-          "react",
-          "tailwindcss",
-          "trae",
-          "ui-design",
-          "uikit",
-          "windsurf-ai"
-        ],
-        "open_issues": 91
-      },
-      {
-        "name": "Genymobile/scrcpy",
-        "description": "Display and control your Android device",
-        "stars": 156391,
-        "forks": 14333,
-        "language": "C",
-        "url": "https://github.com/Genymobile/scrcpy",
-        "updated_at": "2026-12-02T20:11:16Z",
-        "created_at": "2017-11-21T18:00:27Z",
-        "topics": [
-          "android",
-          "c",
-          "camera",
-          "ffmpeg",
-          "libav",
-          "mirroring",
-          "recording",
-          "screen",
-          "sdl3",
-          "virtualdisplay"
-        ],
-        "open_issues": 2966
+        "open_issues": 13678
       },
       {
         "name": "stablyai/orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "stars": 151424,
-        "forks": 9736,
+        "stars": 168057,
+        "forks": 10796,
         "language": "TypeScript",
         "url": "https://github.com/stablyai/orca",
-        "updated_at": "2026-12-02T20:16:47Z",
+        "updated_at": "2026-12-09T09:55:19Z",
         "created_at": "2026-03-17T03:28:57Z",
         "topics": [
           "agent-ide",
@@ -2792,16 +2787,71 @@
           "worktrees",
           "yc-backed"
         ],
-        "open_issues": 10435
+        "open_issues": 12414
+      },
+      {
+        "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "stars": 161418,
+        "forks": 16961,
+        "language": "Python",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "updated_at": "2026-12-09T09:50:57Z",
+        "created_at": "2025-11-30T11:36:31Z",
+        "topics": [
+          "ai-skills",
+          "antigravity",
+          "claude",
+          "claude-code",
+          "codex",
+          "command-line",
+          "copilot",
+          "cursor-ai",
+          "html5",
+          "kiro",
+          "landing-page",
+          "mobile-ui",
+          "qoder",
+          "react",
+          "tailwindcss",
+          "trae",
+          "ui-design",
+          "uikit",
+          "windsurf-ai"
+        ],
+        "open_issues": 90
+      },
+      {
+        "name": "Genymobile/scrcpy",
+        "description": "Display and control your Android device",
+        "stars": 156940,
+        "forks": 14379,
+        "language": "C",
+        "url": "https://github.com/Genymobile/scrcpy",
+        "updated_at": "2026-12-09T09:53:25Z",
+        "created_at": "2017-11-21T18:00:27Z",
+        "topics": [
+          "android",
+          "c",
+          "camera",
+          "ffmpeg",
+          "libav",
+          "mirroring",
+          "recording",
+          "screen",
+          "sdl3",
+          "virtualdisplay"
+        ],
+        "open_issues": 2967
       },
       {
         "name": "rustdesk/rustdesk",
         "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-        "stars": 132776,
-        "forks": 21599,
+        "stars": 134198,
+        "forks": 21989,
         "language": "Rust",
         "url": "https://github.com/rustdesk/rustdesk",
-        "updated_at": "2026-12-02T20:08:05Z",
+        "updated_at": "2026-12-09T09:54:00Z",
         "created_at": "2020-09-28T15:36:08Z",
         "topics": [
           "android",
@@ -2824,16 +2874,16 @@
           "wayland",
           "windows"
         ],
-        "open_issues": 230
+        "open_issues": 250
       },
       {
         "name": "Hack-with-Github/Awesome-Hacking",
         "description": "A collection of various awesome lists for hackers, pentesters and security researchers",
-        "stars": 127188,
-        "forks": 11105,
+        "stars": 127703,
+        "forks": 11141,
         "language": "Unknown",
         "url": "https://github.com/Hack-with-Github/Awesome-Hacking",
-        "updated_at": "2026-12-02T20:12:47Z",
+        "updated_at": "2026-12-09T09:40:12Z",
         "created_at": "2016-03-30T15:47:10Z",
         "topics": [
           "android",
@@ -2846,16 +2896,16 @@
           "reverse-engineering",
           "security"
         ],
-        "open_issues": 53
+        "open_issues": 55
       },
       {
         "name": "react/react-native",
         "description": "A framework for building native applications using React",
-        "stars": 127034,
-        "forks": 25446,
+        "stars": 127081,
+        "forks": 25484,
         "language": "C++",
         "url": "https://github.com/react/react-native",
-        "updated_at": "2026-12-02T18:21:28Z",
+        "updated_at": "2026-12-09T09:07:11Z",
         "created_at": "2015-01-09T18:10:16Z",
         "topics": [
           "android",
@@ -2867,18 +2917,18 @@
           "react",
           "react-native"
         ],
-        "open_issues": 1523
+        "open_issues": 1592
       }
     ],
     "DevOps": [
       {
         "name": "nilbuild/developer-roadmap",
         "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-        "stars": 373219,
-        "forks": 45597,
+        "stars": 373594,
+        "forks": 45783,
         "language": "TypeScript",
         "url": "https://github.com/nilbuild/developer-roadmap",
-        "updated_at": "2026-12-02T19:52:10Z",
+        "updated_at": "2026-12-09T09:47:41Z",
         "created_at": "2017-03-15T13:45:52Z",
         "topics": [
           "angular-roadmap",
@@ -2905,11 +2955,11 @@
       {
         "name": "trimstray/the-book-of-secret-knowledge",
         "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
-        "stars": 263109,
-        "forks": 15036,
+        "stars": 264698,
+        "forks": 15077,
         "language": "Unknown",
         "url": "https://github.com/trimstray/the-book-of-secret-knowledge",
-        "updated_at": "2026-12-02T20:14:31Z",
+        "updated_at": "2026-12-09T09:39:44Z",
         "created_at": "2018-06-23T10:43:14Z",
         "topics": [
           "awesome",
@@ -2932,16 +2982,16 @@
           "security-researchers",
           "sysops"
         ],
-        "open_issues": 190
+        "open_issues": 189
       },
       {
         "name": "DigitalPlatDev/FreeDomain",
         "description": "Free domain registration and practical DNS learning resources for everyone.",
-        "stars": 209898,
-        "forks": 4716,
+        "stars": 210575,
+        "forks": 4727,
         "language": "Markdown",
         "url": "https://github.com/DigitalPlatDev/FreeDomain",
-        "updated_at": "2026-12-02T19:33:38Z",
+        "updated_at": "2026-12-09T09:45:26Z",
         "created_at": "2024-05-30T13:23:00Z",
         "topics": [
           "digitalplat",
@@ -2965,11 +3015,11 @@
       {
         "name": "kubernetes/kubernetes",
         "description": "Production-Grade Container Scheduling and Management",
-        "stars": 129525,
-        "forks": 45051,
+        "stars": 129016,
+        "forks": 45085,
         "language": "Go",
         "url": "https://github.com/kubernetes/kubernetes",
-        "updated_at": "2026-12-02T19:54:55Z",
+        "updated_at": "2026-12-09T09:23:05Z",
         "created_at": "2014-06-06T22:56:04Z",
         "topics": [
           "cncf",
@@ -2977,18 +3027,18 @@
           "go",
           "kubernetes"
         ],
-        "open_issues": 3324
+        "open_issues": 3443
       }
     ],
     "Data": [
       {
         "name": "Snailclimb/JavaGuide",
         "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-        "stars": 159776,
-        "forks": 46083,
+        "stars": 159834,
+        "forks": 46070,
         "language": "JavaScript",
         "url": "https://github.com/Snailclimb/JavaGuide",
-        "updated_at": "2026-12-02T20:10:48Z",
+        "updated_at": "2026-12-09T09:37:12Z",
         "created_at": "2018-05-07T13:27:00Z",
         "topics": [
           "agent",
@@ -3011,107 +3061,118 @@
   },
   "hn_stories": [
     {
-      "id": 50730738,
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "score": 1056,
-      "author": "intunderflow",
-      "time": 1796226747,
-      "descendants": 660,
+      "id": 50818064,
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "score": 310,
+      "author": "droidjj",
+      "time": 1796787024,
+      "descendants": 105,
       "type": "story",
-      "hn_url": "https://news.ycombinator.com/item?id=50730738"
+      "hn_url": "https://news.ycombinator.com/item?id=50818064"
     },
     {
-      "id": 50732864,
-      "title": "The end of freelance web development",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-      "score": 164,
-      "author": "vishnugupta",
-      "time": 1796234441,
-      "descendants": 134,
+      "id": 50810966,
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "score": 1067,
+      "author": "ollin",
+      "time": 1796749435,
+      "descendants": 506,
       "type": "story",
-      "hn_url": "https://news.ycombinator.com/item?id=50732864"
+      "hn_url": "https://news.ycombinator.com/item?id=50810966"
     },
     {
-      "id": 50730556,
-      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "score": 137,
-      "author": "jonbaer",
-      "time": 1796226111,
-      "descendants": 399,
-      "type": "story",
-      "hn_url": "https://news.ycombinator.com/item?id=50730556"
-    },
-    {
-      "id": 50716606,
-      "title": "Ask HN: Who is hiring? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50716606",
-      "score": 105,
-      "author": "whoishiring",
-      "time": 1796140900,
-      "descendants": 172,
-      "type": "story",
-      "hn_url": "https://news.ycombinator.com/item?id=50716606"
-    },
-    {
-      "id": 50726701,
-      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-      "url": "https://deepmind.google/models/gemma/cellgemma/",
-      "score": 533,
-      "author": "estebandalelr",
-      "time": 1796200883,
-      "descendants": 108,
-      "type": "story",
-      "hn_url": "https://news.ycombinator.com/item?id=50726701"
-    },
-    {
-      "id": 50728302,
-      "title": "Don't Trust People Who Talk Like This",
-      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-      "score": 766,
-      "author": "baud147258",
-      "time": 1796215043,
-      "descendants": 364,
-      "type": "story",
-      "hn_url": "https://news.ycombinator.com/item?id=50728302"
-    },
-    {
-      "id": 50732321,
-      "title": "Ford Recalls over 700k Cars After Two Deaths from Carbon Monoxide Poisoning",
-      "url": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8",
+      "id": 50818663,
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
       "score": 106,
-      "author": "bookofjoe",
-      "time": 1796232275,
-      "descendants": 133,
+      "author": "datruck",
+      "time": 1796792886,
+      "descendants": 48,
       "type": "story",
-      "hn_url": "https://news.ycombinator.com/item?id=50732321"
+      "hn_url": "https://news.ycombinator.com/item?id=50818663"
     },
     {
-      "id": 50731700,
-      "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-      "score": 114,
-      "author": "blinding-streak",
-      "time": 1796230046,
-      "descendants": 79,
+      "id": 50809071,
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "score": 879,
+      "author": "encyclopedism",
+      "time": 1796741333,
+      "descendants": 573,
       "type": "story",
-      "hn_url": "https://news.ycombinator.com/item?id=50731700"
+      "hn_url": "https://news.ycombinator.com/item?id=50809071"
     },
     {
-      "id": 50730923,
-      "title": "AI 'prepping' for the medium term",
-      "url": "https://anil.recoil.org/notes/ai-prepping",
-      "score": 130,
-      "author": "nerdypepper",
-      "time": 1796227473,
-      "descendants": 153,
+      "id": 50813672,
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "score": 345,
+      "author": "tptacek",
+      "time": 1796759850,
+      "descendants": 139,
       "type": "story",
-      "hn_url": "https://news.ycombinator.com/item?id=50730923"
+      "hn_url": "https://news.ycombinator.com/item?id=50813672"
+    },
+    {
+      "id": 50771154,
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "score": 135,
+      "author": "tech234a",
+      "time": 1796455602,
+      "descendants": 24,
+      "type": "story",
+      "hn_url": "https://news.ycombinator.com/item?id=50771154"
+    },
+    {
+      "id": 50813095,
+      "title": "Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "score": 409,
+      "author": "lnivlac",
+      "time": 1796757550,
+      "descendants": 95,
+      "type": "story",
+      "hn_url": "https://news.ycombinator.com/item?id=50813095"
+    },
+    {
+      "id": 50810899,
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "score": 468,
+      "author": "vinhnx",
+      "time": 1796749216,
+      "descendants": 159,
+      "type": "story",
+      "hn_url": "https://news.ycombinator.com/item?id=50810899"
+    },
+    {
+      "id": 50773150,
+      "title": "Why did big pharmaceutical companies abandon antibiotics?",
+      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+      "score": 176,
+      "author": "Brajeshwar",
+      "time": 1796476258,
+      "descendants": 151,
+      "type": "story",
+      "hn_url": "https://news.ycombinator.com/item?id=50773150"
+    },
+    {
+      "id": 50806994,
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "score": 369,
+      "author": "mpweiher",
+      "time": 1796730209,
+      "descendants": 333,
+      "type": "story",
+      "hn_url": "https://news.ycombinator.com/item?id=50806994"
     }
   ],
   "total_repos": 50,
-  "total_hn_stories": 9,
+  "total_hn_stories": 10,
   "metadata": {
     "version": "0.4.0",
     "sources": [
