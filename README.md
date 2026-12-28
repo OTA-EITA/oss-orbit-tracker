@@ -11,20 +11,20 @@ GitHub全体の人気OSS・注目プロジェクト・活発リポジトリを**
 
 ---
 
-## 📊 今日のトレンド (2026-12-27 04:33:53)
+## 📊 今日のトレンド (2026-12-28 04:57:42)
 
 | Rank | Repository | Stars | Forks | Language | Description |
 |------|------------|-------|-------|----------|-------------|
-| 1 | **[codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x)** | ⭐ 571,287 | 🍴 53,230 | Markdown | Master programming by recreating your favorite technologies ... |
-| 2 | **[sindresorhus/awesome](https://github.com/sindresorhus/awesome)** | ⭐ 559,109 | 🍴 39,325 | Unknown | 😎 Awesome lists about all kinds of interesting topics [NOTE:... |
-| 3 | **[morluto/rea](https://github.com/morluto/rea)** | ⭐ 511,870 | 🍴 121,556 | TypeScript | Reverse engineer anything, Reimagine everything. RE anything... |
-| 4 | **[public-apis/public-apis](https://github.com/public-apis/public-apis)** | ⭐ 506,491 | 🍴 57,807 | Python | A collective list of free APIs... |
-| 5 | **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** | ⭐ 460,613 | 🍴 46,890 | TypeScript | freeCodeCamp.org's open-source codebase and curriculum. Lear... |
-| 6 | **[EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books)** | ⭐ 404,402 | 🍴 67,430 | Python | :books: Freely available programming books... |
-| 7 | **[openclaw/openclaw](https://github.com/openclaw/openclaw)** | ⭐ 396,885 | 🍴 83,308 | TypeScript | The AI that really does things. Any OS. Any Platform. The lo... |
-| 8 | **[donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer)** | ⭐ 381,572 | 🍴 59,612 | Python | Learn how to design large-scale systems. Prep for the system... |
-| 9 | **[nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap)** | ⭐ 374,630 | 🍴 45,561 | TypeScript | Interactive roadmaps, guides and other educational content t... |
-| 10 | **[jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university)** | ⭐ 366,179 | 🍴 85,227 | Unknown | A complete computer science study plan to become a software ... |
+| 1 | **[codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x)** | ⭐ 571,588 | 🍴 53,245 | Markdown | Master programming by recreating your favorite technologies ... |
+| 2 | **[sindresorhus/awesome](https://github.com/sindresorhus/awesome)** | ⭐ 559,661 | 🍴 39,346 | Unknown | 😎 Awesome lists about all kinds of interesting topics [NOTE:... |
+| 3 | **[morluto/rea](https://github.com/morluto/rea)** | ⭐ 512,950 | 🍴 121,664 | TypeScript | Reverse engineer anything, Reimagine everything. RE anything... |
+| 4 | **[public-apis/public-apis](https://github.com/public-apis/public-apis)** | ⭐ 506,704 | 🍴 57,869 | Python | A collective list of free APIs... |
+| 5 | **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** | ⭐ 460,642 | 🍴 46,897 | TypeScript | freeCodeCamp.org's open-source codebase and curriculum. Lear... |
+| 6 | **[EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books)** | ⭐ 404,469 | 🍴 67,440 | Python | :books: Freely available programming books... |
+| 7 | **[openclaw/openclaw](https://github.com/openclaw/openclaw)** | ⭐ 396,941 | 🍴 83,316 | TypeScript | The AI that really does things. Any OS. Any Platform. The lo... |
+| 8 | **[donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer)** | ⭐ 381,774 | 🍴 59,639 | Python | Learn how to design large-scale systems. Prep for the system... |
+| 9 | **[nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap)** | ⭐ 374,684 | 🍴 45,561 | TypeScript | Interactive roadmaps, guides and other educational content t... |
+| 10 | **[jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university)** | ⭐ 366,199 | 🍴 85,225 | Unknown | A complete computer science study plan to become a software ... |
 
 ---
 
@@ -32,16 +32,16 @@ GitHub全体の人気OSS・注目プロジェクト・活発リポジトリを**
 
 | Rank | Title | Score | Comments |
 |------|-------|-------|----------|
-| 1 | **[Frontier AI arrives in laptop-sized open models approximatel...](https://news.ycombinator.com/item?id=51062875)** | 🔥 866 | 💬 364 |
-| 2 | **[Tell HN: Everyone is building something and no one is using ...](https://news.ycombinator.com/item?id=51061881)** | 🔥 1471 | 💬 1052 |
-| 3 | **[UK Pirate Radio – Archive of British pirate radio stations](https://news.ycombinator.com/item?id=51066416)** | 🔥 153 | 💬 42 |
-| 4 | **[Is buffer overflow detection already clean in Qwen3-32B?](https://news.ycombinator.com/item?id=51066798)** | 🔥 139 | 💬 32 |
-| 5 | **[Pill designed to remove radioactive metals well tolerated in...](https://news.ycombinator.com/item?id=51055663)** | 🔥 279 | 💬 68 |
-| 6 | **[The bitter lesson of biology: Compute doesn’t always win](https://news.ycombinator.com/item?id=51061657)** | 🔥 320 | 💬 345 |
-| 7 | **[Pebble mosaic found at the school where Aristotle taught Ale...](https://news.ycombinator.com/item?id=51057952)** | 🔥 196 | 💬 50 |
-| 8 | **[Roughly Here: Finds where you are from network delay alone](https://news.ycombinator.com/item?id=51053815)** | 🔥 255 | 💬 106 |
-| 9 | **[We Built the Saturn V](https://news.ycombinator.com/item?id=51032454)** | 🔥 145 | 💬 47 |
-| 10 | **[Proxmox VE flaw lets container console users run commands as...](https://news.ycombinator.com/item?id=51063954)** | 🔥 163 | 💬 76 |
+| 1 | **[M4 Max on Linux: up to 2.8× the battery life](https://news.ycombinator.com/item?id=51080048)** | 🔥 288 | 💬 135 |
+| 2 | **[Pulling up the ladder, locking down the future](https://news.ycombinator.com/item?id=51074546)** | 🔥 1245 | 💬 562 |
+| 3 | **[Ansible Galaxy down over 24 hours, no ETA for recovery](https://news.ycombinator.com/item?id=51079983)** | 🔥 105 | 💬 42 |
+| 4 | **[Anthropic engineer confirms putting a trojan in Claude Deskt...](https://news.ycombinator.com/item?id=51080837)** | 🔥 516 | 💬 144 |
+| 5 | **[JSON Huang: an algorithm for parsing JSON on GPUs](https://news.ycombinator.com/item?id=51075712)** | 🔥 520 | 💬 92 |
+| 6 | **[New Collision Attacks on SHA-512](https://news.ycombinator.com/item?id=51072633)** | 🔥 578 | 💬 176 |
+| 7 | **[Everything I know about arithmetic tensor geometry](https://news.ycombinator.com/item?id=51045308)** | 🔥 145 | 💬 40 |
+| 8 | **[Tinyapps.org: catalog of <1.44MB software for Windows and Ma...](https://news.ycombinator.com/item?id=51073734)** | 🔥 356 | 💬 74 |
+| 9 | **[Model_Citizens: 40th Chaos Communication Congress](https://news.ycombinator.com/item?id=51074580)** | 🔥 242 | 💬 110 |
+| 10 | **[Nvidia's AI chips use 6–9% of world EUV capacity, up from 1%...](https://news.ycombinator.com/item?id=51073598)** | 🔥 378 | 💬 300 |
 
 ---
 
@@ -49,38 +49,39 @@ GitHub全体の人気OSS・注目プロジェクト・活発リポジトリを**
 
 ### AI/ML
 
-- **[morluto/rea](https://github.com/morluto/rea)** ⭐ 511,870
-- **[openclaw/openclaw](https://github.com/openclaw/openclaw)** ⭐ 396,885
-- **[nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap)** ⭐ 374,630
-- **[obra/superpowers](https://github.com/obra/superpowers)** ⭐ 344,181
-- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** ⭐ 329,848
+- **[morluto/rea](https://github.com/morluto/rea)** ⭐ 512,950
+- **[openclaw/openclaw](https://github.com/openclaw/openclaw)** ⭐ 396,941
+- **[nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap)** ⭐ 374,684
+- **[obra/superpowers](https://github.com/obra/superpowers)** ⭐ 344,633
+- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** ⭐ 330,535
 
 ### Web
 
-- **[morluto/rea](https://github.com/morluto/rea)** ⭐ 511,870
-- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** ⭐ 460,613
-- **[donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer)** ⭐ 381,572
-- **[nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap)** ⭐ 374,630
-- **[practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning)** ⭐ 292,393
+- **[morluto/rea](https://github.com/morluto/rea)** ⭐ 512,950
+- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** ⭐ 460,642
+- **[donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer)** ⭐ 381,774
+- **[nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap)** ⭐ 374,684
+- **[practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning)** ⭐ 292,484
 
 ### Mobile
 
-- **[morluto/rea](https://github.com/morluto/rea)** ⭐ 511,870
-- **[stablyai/orca](https://github.com/stablyai/orca)** ⭐ 215,516
-- **[flutter/flutter](https://github.com/flutter/flutter)** ⭐ 181,860
-- **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** ⭐ 173,177
-- **[Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)** ⭐ 159,279
+- **[morluto/rea](https://github.com/morluto/rea)** ⭐ 512,950
+- **[stablyai/orca](https://github.com/stablyai/orca)** ⭐ 217,816
+- **[flutter/flutter](https://github.com/flutter/flutter)** ⭐ 181,891
+- **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** ⭐ 173,995
+- **[Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)** ⭐ 159,381
 
 ### DevOps
 
-- **[nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap)** ⭐ 374,630
-- **[trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge)** ⭐ 269,188
-- **[DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain)** ⭐ 212,544
-- **[kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)** ⭐ 127,926
+- **[nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap)** ⭐ 374,684
+- **[trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge)** ⭐ 269,476
+- **[DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain)** ⭐ 212,629
+- **[kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)** ⭐ 127,945
+- **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** ⭐ 127,233
 
 ### Data
 
-- **[Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide)** ⭐ 159,993
+- **[Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide)** ⭐ 159,999
 
 ---
 
@@ -111,4 +112,4 @@ MIT License - 詳細は [LICENSE](LICENSE) をご覧ください
 
 **Made with ❤️ by OSS Community**
 
-🗓 最終更新: 2026-12-27 04:33:53
+🗓 最終更新: 2026-12-28 04:57:42
